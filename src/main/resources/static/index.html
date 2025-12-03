@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="/css/styles.css">
+  </head>
+  <body>
+    <main class="todo-app">
+      <h1>Todo</h1>
+
+      <form id="new-todo-form" class="new-todo-form">
+        <input id="new-todo-input" placeholder="What needs to be done?" autocomplete="off">
+        <button type="submit">Add</button>
+      </form>
+
+      <ul id="todo-list" class="todo-list"></ul>
+    </main>
+
+    <script src="/js/app.js"></script>
+  </body>
+</html>
+
+    <section class="controls">
+      <div class="left">
+        <label>
+          <input id="hide-completed" type="checkbox" /> Hide completed
+        </label>
+      </div>
+      <div class="right">
+        <button id="clear-btn">Clear completed</button>
+        <button id="clear-all">Clear all</button>
+      </div>
+    </section>
+
+    <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+
+    <p id="empty-msg" class="empty">No todos yet — add one above.</p>
+  </main>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
